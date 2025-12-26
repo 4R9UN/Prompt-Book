@@ -3,7 +3,7 @@
 
 **PromptBook** is a high-performance, privacy-focused workspace for managing, testing, and customizing your AI LLM prompts. Designed with a stunning glassmorphism aesthetic and built for true data ownership.
 
-![PromptBook Full Feature Demo](file:///full_feature_demo_1766598297535.webp)
+![PromptBook Full Feature Demo](https://github.com/4R9UN/Prompt-Book/blob/main/full_feature_demo_1766598297535.webp)
 
 ---
 
